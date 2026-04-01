@@ -2,15 +2,15 @@
 </head>
 <body>
     <script>
-        var tempo = (prompt("tempo gasto:"));
-var velocidade = (prompt("velocidade media"));
+        var tempo = parseInt(prompt("tempo gasto:"));
+var velocidade = parseInt(prompt("velocidade media em KM/h"));
 
 var distancia = tempo * velocidade;
 var litros = distancia / 12;
 
-document.write("Velocidade media: " + velocidade + "<br>");
+document.write("Velocidade média: " + velocidade + "<br>");
 document.write("tempo: " + tempo + "<br>");
-document.write("distancia: " + distancia + "<br>");
-document.write("litros usados: " + litros);
+document.write("distância: " + distancia + "<br>");
+document.write(" Quantidade de litros usados: " + litros + "<br>");
     </script>
 </body>

@@ -2,16 +2,17 @@
 </head>
 <body>
     <script>
-        var HT = prompt ("horas trabalhadas");
-        var VH = prompt ("valor por hora ");
-        var PD = prompt ("percentual de desconto")
+        var HT = parseInt(prompt ("Digite a quantidade de horas: "));
+        var VH = parseInt(prompt ("Digite o valor da hora trabalhada: "));
+        var PD = parseInt(prompt ("Digite o percentual de desconto"));
 
-        var SB = (HT * VH);
+        var SB = HT * VH;
         var TD = (PD / 100) * SB;
-        var SL = (SB - TD);
+        var SL = SB - TD;
         document.write("Horas trabalhadas : " + HT + "<br>");
         document.write("Salario bruto: " + SB + "<br>");
         document.write("Desconto: " + TD + "<br>");
         document.write("Salario liquido: " + SL + "<br>");
+
     </script>
 </body>
